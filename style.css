@@ -1,0 +1,32 @@
+.something-1{
+    background-color: #2FA4A9;
+    margin: 100px 350px 100px 350px;
+    text-align: center;
+    width: 400px;
+    height: 150px;
+    padding:  50px 80px 50px 80px;
+    border: 15px dotted darkblue;
+}
+.something-2{
+    background-color: yellow;
+    margin: 100px 350px 100px 350px;
+    text-align: center;
+    width: 400px;
+    height: 150px;
+    padding:  50px 80px 50px 80px;
+    border: 15px dashed gold;
+}
+.something-3{
+    background-color: Crimson
+    ;
+    margin: 100px 350px 100px 350px;
+    text-align: center;
+    width: 400px;
+    height: 150px;
+    padding:  50px 80px 50px 80px;
+    border: 15px inset orange;
+}
+body{
+    background-image: url('https://i.postimg.cc/Fs3tPc7w/colorful-abstract-painting.jpg');
+    opacity: 0.67;
+}
